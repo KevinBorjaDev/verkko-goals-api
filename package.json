@@ -1,0 +1,29 @@
+{
+  "name": "verkko-goals-api",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/KevinBorjaDev/verkko-goals-api#readme",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/KevinBorjaDev/verkko-goals-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KevinBorjaDev/verkko-goals-api.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
